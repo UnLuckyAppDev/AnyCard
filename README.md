@@ -7,7 +7,8 @@ The following is my PCB Business Card Schematic. It's a simple one consisting of
 
 The following is my PCB without the artwork.
 
-<img width="505" height="263" alt="image" src="https://github.com/user-attachments/assets/89183d43-ff48-4f82-8a41-077f251ad614" />
+<img width="423" height="238" alt="image" src="https://github.com/user-attachments/assets/60b78cd9-5e30-4891-9179-35f7ce05dd54" />
+
 
 The following is my PCB without the wiring and the front of the card.
 
