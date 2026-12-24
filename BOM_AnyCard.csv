@@ -1,0 +1,7 @@
+
+ ID	Name	Designator	Footprint	Quantity	Manufacturer Part	Manufacturer	Supplier	Supplier Part	Price	3DModel	link
+"1"	"25X48MM_NFC_ANTENNA"	"1"	"25X48MM_NFC_ANTENNA"	"1"	""	""	""	""	""	""	""
+"2"	"17-21SUYC/TR8"	"ANYCARD"	"LED0805-R-RD"	"1"	"KT-0805黄灯"	"KENTO"	"LCSC"	"C2296"	"0.013"	"LED0805-RD"	"https://item.szlcsc.com/88042.html"
+"3"	"47Ω"	"R1"	"R0805"	"1"	"QR0805F47R0P05Z"	"EVER OHMS(天二科技)"	"LCSC"	"C176195"	"0.007"	"R0805_L2.0-W1.3-H0.6"	"https://item.szlcsc.com/142685.html"
+"4"	"220nF"	"C1"	"C0603"	"1"	"CL10B224KA8NFNC"	"SAMSUNG(三星)"	"LCSC"	"C16194121"	"0.008"	"C0603_L1.6-W0.8-H0.8"	"https://item.szlcsc.com/362304.html"
+"5"	"NT3H2111W0FHKH"	"U1"	"XQFN-8_L1.6-W1.6-P0.50-BL_NT3H2111W0FHKH"	"1"	"NT3H2111W0FHKH"	"NXP(恩智浦)"	"LCSC"	"C710403"	"0.549"	""	"https://www.nxp.com/docs/en/data-sheet/NT3H2111_2211.pdf"
